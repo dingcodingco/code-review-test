@@ -12,6 +12,9 @@ import {
   rotateScaleIn,
   createInfiniteAnimation,
 } from "./animations/variants";
+import Guestbook from "./components/Guestbook";
+import SubscriberCounter from "./components/SubscriberCounter";
+import LatestVideos from "./components/LatestVideos";
 
 export default function Home() {
   const shouldReduceMotion = useReducedMotion();
@@ -320,6 +323,12 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Subscriber Counter */}
+      <SubscriberCounter />
+
+      {/* Latest Videos Section */}
+      <LatestVideos />
+
       {/* Popular Videos Section */}
       <section id="videos" className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
@@ -532,6 +541,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Guestbook Section */}
+      <Guestbook />
 
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4">
