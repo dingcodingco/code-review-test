@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__serena__get_current_config",
+      "Bash(npx create-next-app:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "mcp__playwright__browser_navigate",
+      "Bash(npm install:*)",
+      "Read(//Users/hyunjoon/project/ai-native-developer-dingco/**)",
+      "Bash(mv:*)",
+      "Bash(rmdir:*)",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_resize"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
