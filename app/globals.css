@@ -31,3 +31,25 @@ body {
     text-wrap: balance;
   }
 }
+
+/* Gradient animation for hero text */
+@keyframes gradient-slide {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-slide {
+  animation: gradient-slide 5s linear infinite;
+  background-size: 200% 100%;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-gradient-slide {
+    animation: none;
+  }
+}
