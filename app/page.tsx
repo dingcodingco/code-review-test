@@ -57,7 +57,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-dark via-gray-900 to-dark">
+    <main className="min-h-screen bg-gradient-to-b from-blue-900 via-blue-800 to-blue-900">
       {/* Navigation */}
       <motion.nav
         {...slideInFromTop}
